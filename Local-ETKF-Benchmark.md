@@ -13,7 +13,7 @@
 | Language | version | comments | run-time (s) |
 |----------|---------|----------|--------------|
 | Julia    | 0.4.5   |          | 43.362 |
-| Fortran (gfortran)  | 4.8.4   | intrinstic matmul             |  136.481 |
+| Fortran (gfortran)  | 4.8.4   | intrinsic matmul             |  136.481 |
 | Fortran (gfortran) | 4.8.4   | matmul calls external BLAS    |  32.483  |
 | Matlab   | R2013a  |          | 31.1854      |
 | Octave   | 3.8.1   |          | 58.019       |
