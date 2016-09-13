@@ -1,4 +1,3 @@
-# Local ETKF Benchmark
 
 ## Parameters
 
